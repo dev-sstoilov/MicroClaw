@@ -56,8 +56,7 @@ microclaw/
 
 ### 1. Install dependencies
 ```bash
-pip install discord.py httpx
-# Optional: pip install croniter   (for full cron expression support)
+pip install -r requirements.txt
 ```
 
 ### 2. Create your Discord bot
@@ -110,7 +109,7 @@ sudo systemctl start microclaw
 
 | Command | Description |
 |---|---|
-| *(just talk)* | Send any message to Nano — she'll use tools as needed |
+| *(just talk)* | Send any message to Nano — it will use tools as needed |
 | `!nano` | Help / command list |
 | `!memory` | Show memory stats (messages stored, compression threshold) |
 | `!clear` | Wipe all stored memory for this channel |
