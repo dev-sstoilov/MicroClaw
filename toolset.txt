@@ -1,0 +1,258 @@
+# MicroClaw — toolset.txt
+# ════════════════════════════════════════════════════════
+# List every tool/binary Nano should know is installed.
+# Format is free-form text — Nano reads this whole file.
+# Reload at runtime with !reloadtoolset
+# ════════════════════════════════════════════════════════
+
+
+
+[KALI META-PACKAGES]
+--------------------
+kali-tools-top10
+kali-tools-information-gathering
+kali-tools-vulnerability
+kali-tools-web
+kali-tools-database
+kali-tools-wireless
+kali-tools-802-11
+kali-tools-bluetooth
+kali-tools-rfid
+kali-tools-sdr
+kali-tools-exploitation
+kali-tools-sniffing-spoofing
+kali-tools-post-exploitation
+kali-tools-forensics
+kali-tools-passwords
+kali-tools-reverse-engineering
+
+
+[RECON & OSINT]
+---------------
+nmap                        — network scanner
+masscan                     — fast port scanner
+dnsrecon                    — DNS enumeration
+dnsenum                     — DNS enumeration
+fierce                      — DNS brute forcer
+whois                       — domain lookup
+theharvester                — email/domain OSINT
+recon-ng                    — OSINT framework
+spiderfoot                  — automated OSINT
+amass                       — subdomain enumeration
+subfinder                   — subdomain discovery
+sublist3r                   — subdomain enumeration
+sherlock-project             — username OSINT across platforms
+shodan                      — Shodan CLI (requires API key)
+
+
+[SCANNING & ENUMERATION]
+------------------------
+nikto                       — web server scanner
+lynis                       — security auditing
+netdiscover                 — ARP network discovery
+arp-scan                    — ARP scanner
+hping3                      — packet crafting
+p0f                         — passive OS fingerprinting
+enum4linux                  — Windows/Samba enumeration
+smbclient                   — SMB client
+smbmap                      — SMB share mapper
+nbtscan                     — NetBIOS scanner
+crackmapexec                — Windows network enum
+snmp                        — SNMP tools
+onesixtyone                 — SNMP scanner
+openvas / gvm               — vulnerability scanner
+
+
+[WEB ATTACKS]
+-------------
+burpsuite                   — web proxy / interceptor
+zaproxy                     — OWASP web proxy
+mitmproxy                   — CLI web proxy
+dirb                        — web content scanner
+dirbuster                   — web directory brute forcer
+gobuster                    — directory/DNS brute forcer
+ffuf                        — fast web fuzzer
+wfuzz                       — web fuzzer
+feroxbuster                 — recursive content discovery
+whatweb                     — web fingerprinting
+wafw00f                     — WAF detection
+sqlmap                      — SQL injection
+wpscan                      — WordPress scanner
+joomscan                    — Joomla scanner
+xsser                       — XSS scanner
+xsstrike                    — XSS scanner (pip)
+beef-xss                    — browser exploitation framework
+commix                      — command injection
+nikto                       — web vulnerability scanner
+
+
+[WIRELESS]
+----------
+aircrack-ng                 — WEP/WPA cracking suite
+airmon-ng                   — monitor mode management
+airodump-ng                 — packet capture
+aireplay-ng                 — packet injection
+reaver                      — WPS brute force
+bully                       — WPS brute force
+pixiewps                    — WPS pixie dust attack
+hostapd                     — access point daemon
+hostapd-wpe                 — rogue AP / WPA Enterprise
+dnsmasq                     — DNS/DHCP for rogue AP
+eaphammer                   — EAP attacks / evil twin
+bettercap                   — MITM framework
+wireshark                   — GUI packet analyser
+tshark                      — CLI packet analyser
+tcpdump                     — packet capture
+ettercap                    — MITM / sniffing
+dsniff                      — network sniffing suite
+bluez                       — Bluetooth stack
+btscanner                   — Bluetooth scanner
+blueranger                  — Bluetooth proximity
+bluescan                    — Bluetooth OSINT (pip)
+kismet                      — wireless IDS / sniffer
+
+
+[EXPLOITATION]
+--------------
+metasploit-framework        — exploitation framework
+msfconsole                  — MSF console
+msfvenom                    — payload generator
+exploitdb / searchsploit    — exploit database
+set                         — social engineering toolkit
+beef-xss                    — browser exploitation
+gdb                         — GNU debugger
+gef                         — GDB enhanced features
+radare2                     — reverse engineering framework
+binwalk                     — firmware analysis
+ltrace                      — library call tracer
+strace                      — system call tracer
+patchelf                    — ELF binary patcher
+pwntools                    — CTF/exploit dev framework (pip)
+ropper                      — ROP gadget finder (pip)
+responder                   — LLMNR/NBT-NS/MDNS poisoner
+bettercap                   — network MITM
+arpwatch                    — ARP monitoring
+
+
+[PASSWORDS]
+-----------
+hashcat                     — GPU/CPU hash cracker
+john                        — John the Ripper
+hydra                       — online brute forcer
+medusa                      — parallel brute forcer
+ncrack                      — network auth cracker
+crowbar                     — VPN/RDP/SSH brute forcer
+hash-identifier             — hash type identifier
+hashid                      — hash type identifier
+name-that-hash              — hash identifier (pip)
+cewl                        — custom wordlist generator
+crunch                      — wordlist generator
+wordlists                   — Kali wordlists package
+seclists                    — SecLists collection
+rockyou.txt                 — classic password wordlist
+impacket-scripts            — Windows/AD attack scripts
+
+
+[POST-EXPLOITATION]
+-------------------
+linpeas                     — Linux privilege escalation
+LinEnum                     — Linux enumeration
+PEASS-ng                    — privilege escalation suite
+proxychains4                — proxy chaining
+sshuttle                    — VPN over SSH
+socat                       — multipurpose relay
+chisel                      — TCP tunnel over HTTP
+bloodhound                  — AD attack path mapping
+bloodhound-python            — BloodHound ingestor (pip)
+neo4j                       — BloodHound database
+sliver                      — C2 framework
+netexec                     — Windows/AD network tool
+impacket                    — Windows protocol toolkit
+mimikatz                    — credential dumping (via MSF)
+
+
+[FORENSICS]
+-----------
+autopsy                     — digital forensics platform
+sleuthkit                   — CLI forensics tools
+foremost                    — file carving
+scalpel                     — file carving
+testdisk                    — partition recovery
+photorec                    — file recovery
+volatility3                 — memory forensics framework
+steghide                    — steganography
+stegcracker                 — steg brute forcer
+exiftool                    — metadata analysis
+binwalk                     — binary/firmware analysis
+wireshark                   — network forensics
+tshark                      — CLI network forensics
+tcpdump                     — packet capture
+yara                        — malware pattern matching
+rkhunter                    — rootkit hunter
+chkrootkit                  — rootkit checker
+radare2                     — binary analysis
+rizin                       — binary analysis
+rizin-cutter                — GUI for rizin
+
+
+[EXTRAS — PROJECTDISCOVERY SUITE]
+----------------------------------
+nuclei                      — template-based vuln scanner
+httpx                       — HTTP toolkit
+subfinder                   — subdomain discovery
+dnsx                        — DNS toolkit
+naabu                       — port scanner
+katana                      — web crawler / attack surface
+
+
+[EXTRAS — OTHER]
+----------------
+docker / docker.io          — container runtime
+netexec                     — CrackMapExec successor
+zsh                         — Z shell
+oh-my-zsh                   — zsh framework
+fzf                         — fuzzy finder
+bat                         — better cat
+ripgrep (rg)                — fast grep
+fd-find                     — fast find
+tldr                        — simplified man pages
+tmux                        — terminal multiplexer
+screen                      — terminal multiplexer
+
+
+[PYTHON LIBRARIES]
+------------------
+impacket                    — Windows protocol attacks
+pwntools                    — exploit development
+scapy                       — packet manipulation
+requests                    — HTTP library
+beautifulsoup4              — HTML parsing
+paramiko                    — SSH library
+pyOpenSSL                   — SSL/TLS
+dnspython                   — DNS toolkit
+mitmproxy                   — HTTP/S proxy
+sherlock-project             — username OSINT
+shodan                      — Shodan API
+sublist3r                   — subdomain enum
+bloodhound-python            — BloodHound ingestor
+netexec                     — AD/Windows attacks
+name-that-hash              — hash identification
+xsstrike                    — XSS scanner
+bluescan                    — Bluetooth OSINT
+
+
+=====================================================
+NOTE: Hashcat runs CPU-only on Raspberry Pi (no GPU).
+NOTE: Wireless attacks require external adapter with
+      monitor mode support (e.g. Alfa AWUS036ACS).
+NOTE: Wordlists location: /usr/share/wordlists/
+NOTE: Go tools location: ~/go/bin/
+NOTE: Git clones location: /opt/
+=====================================================
+
+# ── Notes for Nano ─────────────────────────────────────────
+# - All tools above are installed system-wide
+# - Always confirm target authorisation before active scanning
+# - Use tmux for long-running tasks: tmux new -d -s scan 'nmap ...'
+# - Wordlists are at: /usr/share/wordlists/ (rockyou, dirbuster, etc.)
+# - Pi Zero 2W RAM is 512 MB — avoid running multiple heavy tools in parallel

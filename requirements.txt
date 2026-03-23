@@ -1,0 +1,16 @@
+# MicroClaw — requirements.txt
+# ══════════════════════════════════════════════
+# Minimum install (Pi Zero 2 W friendly):
+#   pip install -r requirements.txt
+#
+# Optional (faster cron parsing):
+#   pip install croniter
+# ══════════════════════════════════════════════
+
+discord.py>=2.3.0
+httpx>=0.27.0
+
+# Optional — uncomment if you want full cron expression support:
+croniter>=2.0.0
+
+ollama
