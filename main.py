@@ -734,17 +734,18 @@ class MicroClaw(commands.Bot):
 
         @self.command(name="sysinfo")
         async def cmd_sysinfo(ctx):
-            async with ctx.typing():
-                r = await self.executor.run(
-                    "echo '=== Uptime ===' && uptime && "
-                    "echo '=== Memory ===' && free -h && "
-                    "echo '=== Disk ===' && df -h / && "
-                    "echo '=== CPU temp ===' && "
-                    "cat /sys/class/thermal/thermal_zone0/temp 2>/dev/null | "
-                    "awk '{printf \"%.1f°C\\n\", $1/1000}' || echo 'N/A'",
-                    timeout=10,
-                )
-                out = (r["stdout"] or r["stderr"])[:1800]
+            status = await ctx.send("⚙️ Gathering system info…")
+            r = await self.executor.run(
+                "echo '=== Uptime ===' && uptime && "
+                "echo '=== Memory ===' && free -h && "
+                "echo '=== Disk ===' && df -h / && "
+                "echo '=== CPU temp ===' && "
+                "cat /sys/class/thermal/thermal_zone0/temp 2>/dev/null | "
+                "awk '{printf \"%.1f°C\\n\", $1/1000}' || echo 'N/A'",
+                timeout=10,
+            )
+            out = (r["stdout"] or r["stderr"])[:1800]
+            await status.delete()
             await ctx.send(f"📊 **System Info:**\n```\n{out}\n```")
 
         @self.command(name="tasks")
